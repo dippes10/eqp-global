@@ -15,7 +15,7 @@ export function PerformanceMonitor() {
           try {
             const observer = new PerformanceObserver((list) => {
               for (const entry of list.getEntries()) {
-                console.log(`[v0] ${entry.name}:`, entry)
+                console.log(` ${entry.name}:`, entry)
               }
             })
             observer.observe({ entryTypes: ["largest-contentful-paint", "first-input", "layout-shift"] })
